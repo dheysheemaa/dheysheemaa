@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: Platane/snk@v3
         with:
-          github_user_name: sakthivelvelmurugan
+          github_user_name: dheysheemaa
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
