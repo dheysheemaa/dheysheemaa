@@ -85,11 +85,12 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=dheysheemaa&theme=react-dark&hide_border=true"/>
 
-
-</div>
 <p align="center">
   <img src="https://raw.githubusercontent.com/dheysheemaa/dheysheemaa/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
+
+</div>
+
 ---
 
 ##  Currently Learning  
