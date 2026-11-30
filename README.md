@@ -1,120 +1,94 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=800080&text=Dheysheemaa%20S&desc=Full%20Stack%20Developer%20|%20UI/UX%20Designer">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=+Passionate+Full-Stack+Developer;🚀+Building+Modern+Web+Applications;+Always+Learning+New+Technologies" alt="Typing SVG" />
+<h1 align="center">Hi 👋, I'm Dheysheemaa S</h1>
 
-</div>
+<h3 align="center">
+Computer Science and Business Systems Student
+</h3>
 
-<div align="center">
+<p align="center">
+  Aspiring Software Developer | Java | Web Development | Full-Stack & Cloud Learner
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dheysheemaa&color=8B5CF6&style=for-the-badge&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/dheysheemaa?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
-![GitHub User's stars](https://img.shields.io/github/stars/dheysheemaa?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
-
-</div>
-
-<div align="center">
-
- **Passionate learner and developer** who loves building **full-stack web apps**, exploring **DSA**, and working with **modern tech tools**.  
- Currently diving deep into **JavaScript, React, Firebase, and MongoDB**, while also sharpening my **C++, Python, and Java** fundamentals for problem solving and algorithmic thinking.
-
-</div>  
-
-
-##  Technical Skills  
-
-<table align="center" width="100%">
-  <tr>
-    <th align="left">Programming Languages</th>
-    <td>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Frontend Development</th>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Backend & Frameworks</th>
-    <td>
-      <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" />
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Databases & Tools</th>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-
-##  DSA & Problem Solving Achievements
-
-###  **1207+ Problems Solved Across Platforms**
-
-| Platform | Problems Solved | Max Rating |
-|----------|----------------|------------|
-| **LeetCode** | 6 | 1476 |
-| **CodeChef** | 387 | 1125 |
-| **CodeForces** | 3 | - |
-
-
-
----
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dheysheemaa&show_icons=true&theme=dark&hide_border=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheysheemaa&layout=compact&theme=dark&hide_border=true"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dheysheemaa&theme=dark&hide_border=true"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dheysheemaa&theme=react-dark&hide_border=true"/>
-
-
-![snake gif](https://github.com/dheysheemaa/dheysheemaa/blob/output/github-snake-dark.svg)
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+and+Learning+Every+Day;Turning+Ideas+into+Projects" />
+</p>
 
 ---
 
-##  Currently Learning  
-- Advanced React patterns and state management
-- Advanced Data Structures & Algorithms
-- Problem Solving techniques and optimization
-- Full-Stack Development best practices
+## 👩‍💻 About Me
+
+- 🎓 CSBS student at Kalaignar Karunanidhi Institute of Technology
+- 💻 Interested in software development and web technologies
+- 🌱 Currently learning Full-Stack Development and Cloud Computing
+- ☕ Practicing Java, SQL, and problem-solving
+- 🚀 Building projects to solve practical problems
+- 🎯 Looking for software development internship opportunities
 
 ---
 
-##  Connect with Me  
-<p align="left">
-  <a href="https://github.com/dheysheemaa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/dheysheemaa/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:dheysheemaa1224@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>  
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+### Web Technologies
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+### Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
-<div align="center">
+## 🚀 Featured Projects
 
-###  Fun Fact
-*"In the vast universe of code, every problem is just a star waiting to be discovered!"*
+### 🏥 Smart Hospital Queue Management System
+A web-based system designed to simplify patient registration, token generation, and queue tracking.
 
-**⭐ From [dheysheemaa](https://github.com/dheysheemaa)**
+### 🌐 Personal Portfolio
+A personal website to showcase my skills, projects, and development journey.
 
-</div>
+### 🛒 E-Kart Website
+A web development project focused on creating an online shopping interface.
+
+---
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dheysheemaa&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheysheemaa&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dheysheemaa&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p>
+  <a href="https://linkedin.com/in/dheysheemaa-s/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/dheysheemaa">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning consistently. Building meaningfully. Growing every day.</i>
+</p>
