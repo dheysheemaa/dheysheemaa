@@ -68,9 +68,8 @@
 
 | Platform | Problems Solved | Max Rating |
 |----------|----------------|------------|
-| **LeetCode** | 6 | 1476 |
-| **CodeChef** | 387 | 1125 |
-| **CodeForces** | 3 | - |
+| **LeetCode** | 450+ | 1756 |
+| **CodeChef** | 550+ | 1502 |
 
 
 
