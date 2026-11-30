@@ -87,7 +87,11 @@
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dheysheemaa/dheysheemaa/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
+  <img
+    src="https://raw.githubusercontent.com/dheysheemaa/dheysheemaa/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
 </div>
