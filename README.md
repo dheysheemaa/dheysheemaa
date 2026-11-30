@@ -85,9 +85,14 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=dheysheemaa&theme=react-dark&hide_border=true"/>
 
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dheysheemaa/dheysheemaa/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img
+    src="https://gh-heat.anishroy.com/api/dheysheemaa/svg?theme=purple&darkMode=true&showLegend=false&cellSize=13&cellGap=3&borderWidth=1&borderColor=38204F&bg=0D1117"
+    alt="Purple GitHub contribution heatmap"
+  />
 </p>
+
 
 </div>
 
